@@ -1,0 +1,17 @@
+.btn-red {
+  background-color: #000000;
+  padding: 20px 40px;
+  border-radius: 40px;
+  color: white;
+  display: inline-block;
+  transition: 0.3s;
+  font-weight: bold;
+  text-decoration: none;
+  font-family: "Roboto", sans-serif;
+  margin-top: 20px;
+}
+
+.btn-red:hover { 
+  background-color: #444444;
+  transform: scale(1.05);
+}
